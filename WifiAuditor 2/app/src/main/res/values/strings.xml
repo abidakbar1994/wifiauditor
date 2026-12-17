@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WifiAuditor</string>
+    <string name="disclaimer">For authorized security testing only. Use solely on networks you own or have explicit written permission to test.</string>
+</resources>
