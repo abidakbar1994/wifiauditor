@@ -31,9 +31,3 @@ jobs:
           name: WifiAuditor-debug-apk
           path: "WifiAuditor 2/app/build/outputs/apk/debug/app-debug.apk"
           if-no-files-found: error
-      - name: Publish Release
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: latest-build
-          name: Latest WifiAuditor build
-          files: "WifiAuditor 2/app/build/outputs/apk/debug/app-debug.apk"
