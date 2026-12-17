@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+defaults:
+  run:
+    working-directory: "WifiAuditor 2"
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -23,10 +27,10 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: WifiAuditor-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: "WifiAuditor 2/app/build/outputs/apk/debug/app-debug.apk"
           if-no-files-found: error
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: latest-build
           name: Latest WifiAuditor build
-          files: app/build/outputs/apk/debug/app-debug.apk
+          files: "WifiAuditor 2/app/build/outputs/apk/debug/app-debug.apk"
